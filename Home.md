@@ -1,1 +1,1 @@
-Welcome to the bingo wiki! Partially based on https://github.com/jennybc/bingo @jennybc
+Welcome to the bingo wiki!
